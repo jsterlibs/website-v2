@@ -1,0 +1,1 @@
+{"id":"gss","description":"A CSS-like language for describing 3D scenes that compiles to shaders for WebGL2 and WebGPU.","logo":"/images/repo.png","name":"GSS","links":{"site":"https://github.com/LukyVj/GSS","github":"https://github.com/LukyVj/GSS"},"tags":["tools"]}
