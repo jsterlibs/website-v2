@@ -9,8 +9,6 @@ body: |
 
   **CDNperf** is a service that allows you to benchmark various CDN providers focusing on JavaScript libraries and frameworks. Our service uses [Pingdom](https://www.pingdom.com/) as the data provider. The user interface is development of our own.
 
-  Remember that Monthly JSter is available as [a newsletter](https://buttondown.email/jster). We promise to spam you only once per month!
-
   ## Libraries
 
   * [js-sequence-diagrams](http://bramp.github.io/js-sequence-diagrams/) - Write your UML sequence diagrams! [JSter entry](http://jster.net/library/js-sequence-diagrams)
