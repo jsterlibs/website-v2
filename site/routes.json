@@ -1,8 +1,8 @@
 {
   "/": {
     "meta": {
-      "title": "JSter – JavaScript Catalog",
-      "description": "JSter catalogues JavaScript libraries per purpose"
+      "title": "JSter – JavaScript Archive",
+      "description": "Browse the archived JavaScript library catalog and read JSter articles and newsletter issues from 2012 to 2026."
     },
     "layout": "siteIndex",
     "dataSources": {

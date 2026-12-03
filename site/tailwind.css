@@ -1,6 +1,16 @@
 @import "tailwindcss";
 
 @layer components {
+  .archive-date {
+    border-inline-start: 2px solid currentColor;
+    color: #3a2fa6;
+    font-size: 0.875rem;
+    font-weight: 600;
+    padding-inline-start: 0.625rem;
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
+
   .not-found {
     align-items: center;
     display: flex;

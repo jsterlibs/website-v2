@@ -3,7 +3,14 @@
     <JsonLd
       &data="(websiteJsonLd (get context meta.url) (get context meta.siteName) (get context meta.description))"
     />
-    <div class="p-4 mx-auto max-w-5xl">
+    <div class="p-4 py-8 mx-auto max-w-5xl flex flex-col gap-6">
+      <header class="flex flex-col gap-2">
+        <h1 class="catalog-heading">The JSter archive</h1>
+        <p class="catalog-kicker">
+          Browse JavaScript libraries by category, or explore fourteen years of
+          <SiteLink href="/blog/">articles and newsletter issues</SiteLink>.
+        </p>
+      </header>
       <AllCategories &categories="(get context parentCategories)" />
     </div>
   </slot>
