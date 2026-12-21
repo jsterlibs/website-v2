@@ -5,13 +5,6 @@ function init() {
     return s.trim().toLowerCase();
   }
 
-  function escapeXml(input = "") {
-    return String(input)
-      .replace(/&/g, "&amp;")
-      .replace(/</g, "&lt;")
-      .replace(/>/g, "&gt;");
-  }
-
   function canonicalUrl(siteUrl: string, pathname: string) {
     return urlJoin(siteUrl || "https://jster.net/", trimUrl(pathname));
   }
@@ -186,7 +179,6 @@ function init() {
     catalogJsonLd,
     cleanUrl,
     collectionPageJsonLd,
-    escapeXml,
     formatDate,
     libraryJsonLd,
     urlJoin,
