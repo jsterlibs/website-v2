@@ -95,20 +95,20 @@
         </div>
         <div>
           <div>
-            Dependency count:&nbsp;
+            Dependency count:<noop &children="(raw '&nbsp;')" />
             <span
               &children="(get context library.security.metrics.dependencyCount)"
             />
           </div>
           <div>
-            Dependency vulnerability count:&nbsp;
+            Dependency vulnerability count:<noop &children="(raw '&nbsp;')" />
             <span
               &children="(get context library.security.metrics.dependencyVulnerabilityCount)"
             />
           </div>
         </div>
         <div &visibleIf="(get context library.npmName)">
-          Source:&nbsp;
+          Source:<noop &children="(raw '&nbsp;')" />
           <SiteLink
             &href="(concat https://socket.dev/npm/package/ (get context library.npmName))"
             >socket.dev</SiteLink
