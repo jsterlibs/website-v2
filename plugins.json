@@ -29,7 +29,7 @@
       }
     },
     {
-      "path": "./node_modules/gustwind/plugins/copy/mod.js",
+      "path": "./site/plugins/copyLegacyImages.ts",
       "options": {
         "inputPath": "./assets/img",
         "outputPath": "./img"

@@ -28,7 +28,7 @@ const plugin = {
         const siteUrl = meta.url || "https://jster.net/";
         const sitemapXml = await buildSitemapXml({
           cwd,
-          outputDirectory: path.join(cwd, outputDirectory),
+          outputDirectory: path.resolve(cwd, outputDirectory),
           siteUrl,
         });
         const blogMarkdownFiles = await buildBlogMarkdownFiles(cwd, outputDirectory);
